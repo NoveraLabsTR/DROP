@@ -207,3 +207,5 @@ Testing, reliability, privacy, and data integrity take priority over adding feat
   <strong>Less friction. More clarity.</strong><br />
   DROP — Your personal space for things worth keeping.
 </p>
+
+Bu satır Claude Duet üzerinden eklendi.
